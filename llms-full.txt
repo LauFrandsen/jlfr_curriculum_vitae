@@ -23,7 +23,7 @@ With a solid background in software development, I was both Data Scientist and T
 
 ### Agentic AI & LLM systems
 
-Agentic workflows, document extraction and LLM evaluation, on the frontier labs' models and on local ones.
+Agentic workflows, document extraction and LLM evaluation, on frontier and local models. At model level: fine-tuning, quantization and vocabulary pruning.
 
 ### Machine learning & data science
 
@@ -108,9 +108,9 @@ Technologies: Python, Databricks, MLflow, Azure, PySpark.
 
 ## Technical skills
 
-- LLMs & AI agents: LangChain, LlamaIndex, PydanticAI, MCP, RAG, Vector Databases, Prompt Engineering, Few-shot Prompting, Structured Output, Fine-tuning, Synthetic Data Generation, Document Extraction. Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta), and with running models locally.
-- Agentic development: Claude Code, Agentic Coding, Spec-driven Development, Local Models, Agent Harness Setup, Model Benchmarking.
-- Evals & observability: LLM Evaluation, Langfuse, RAGAS, Human-in-the-loop Evaluation.
+- LLMs, agents & evals: LangChain, LlamaIndex, PydanticAI, MCP, RAG, Vector Databases, Prompt Engineering, Few-shot Prompting, Structured Output, Synthetic Data Generation, Document Extraction, LLM Evaluation, Langfuse, RAGAS, Human-in-the-loop Evaluation. Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta).
+- Agentic development: Claude Code, Agentic Coding, Spec-driven Development, Agent Harness Setup.
+- Local models & training: Local Models, Pre-training, Post-training, Fine-tuning, Quantization, Vocabulary Pruning, Model Benchmarking.
 - Data science & ML: Deep Learning, Computer Vision, Traditional ML, Time-series Prediction, Predictive Maintenance, Statistical Analysis, MLflow, Neuroevolution.
 - Programming: Python, Java, SQL. Very strong Python background, for both low-level and high-level programming.
 - Cloud, MLOps & big data: Databricks, PySpark, Cloud deployment of AI models, MLOps, ModelMesh, AI health monitoring, Azure virtual machines, Hadoop File System (HDFS), High-Performance Computing with Ray.
@@ -120,8 +120,8 @@ Technologies: Python, Databricks, MLflow, Azure, PySpark.
 
 ### Team leadership
 
-- Experience as Team Lead, motivating and coordinating teams
-- Experience as Project Lead, with an understanding of project planning, team management and successful deliveries
+- Skilled team leader, motivating and coordinating teams
+- Skilled project lead, strong at project planning, team management and successful deliveries
 
 ### Communication
 

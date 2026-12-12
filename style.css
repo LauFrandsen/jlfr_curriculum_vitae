@@ -518,7 +518,7 @@ html.no-webgl .graphic-toggle, html.no-webgl .graphic-menu { display: none; }
   bottom: max(var(--gutter), env(safe-area-inset-bottom));
   z-index: 3;   /* above the graphic on the horizon */
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto;   /* the stops give way before Back and Next are pushed out */
   align-items: center;
   gap: 0.2rem 0.75rem;
   padding: 0.7rem 0.7rem 0.7rem 1rem;
@@ -533,6 +533,7 @@ html.no-webgl .graphic-toggle, html.no-webgl .graphic-menu { display: none; }
 @media (max-width: 719px) {   /* a phone: up off the bottom edge, in easier reach of the thumb */
   .tour { bottom: calc(max(var(--gutter), env(safe-area-inset-bottom)) + 20px); }
   .tour .tour-steps button { min-height: 46px; padding: 0.5rem 1.1rem; }
+  @media (max-width: 359px) { .tour .tour-steps button { padding: 0.5rem 0.75rem; } }
   html.touring .sound-button { bottom: calc(max(var(--gutter), env(safe-area-inset-bottom)) + 20px); }
 }
 .sound-button { transition: background-color 0.2s, color 0.2s, border-color 0.2s, bottom 0.4s; }
@@ -610,14 +611,16 @@ html.touring .tour-button { opacity: 0; pointer-events: none; }
 }
 .tour-stops {
   display: flex;
+  min-width: 0;
   margin: 0 0 0 -5px;
   padding: 0;
   list-style: none;
 }
+.tour-stops li { flex: 0 1 17px; min-width: 9px; }   /* on a narrow phone they stand closer */
 .tour-stop {
   display: grid;
   place-items: center;
-  width: 17px;
+  width: 100%;
   height: 28px;
   padding: 0;
   border: 0;
@@ -652,7 +655,9 @@ html.touring .tour-button { opacity: 0; pointer-events: none; }
 @media (hover: hover) {
   .tour-end:hover { border-color: var(--line-strong); color: var(--ink); }
   .tour-back:not(:disabled):hover { border-color: var(--ink); }
-  .tour-steps .tour-next:hover { background: transparent; color: var(--ink); }
+  /* Next stays filled under the mouse (it rests there from one click to the next), only warmer:
+     turned to an outline it looked like Back. */
+  .tour-steps .tour-next:hover { border-color: var(--burn); background: var(--burn); }
 }
 
 /* ---------- CV column ---------- */
