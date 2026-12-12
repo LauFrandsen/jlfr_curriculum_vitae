@@ -112,8 +112,7 @@ Technologies: Python, Databricks, MLflow, Azure, PySpark.
 - Agentic development: Claude Code, Agentic Coding, Spec-driven Development, Agent Harness Setup.
 - Local models & training: Local Models, Pre-training, Post-training, Fine-tuning, Quantization, Vocabulary Pruning, Model Benchmarking.
 - Data science & ML: Deep Learning, Computer Vision, Traditional ML, Time-series Prediction, Predictive Maintenance, Statistical Analysis, MLflow, Neuroevolution.
-- Programming: Python, Java, SQL. Very strong Python background, for both low-level and high-level programming.
-- Cloud, MLOps & big data: Databricks, PySpark, Cloud deployment of AI models, MLOps, ModelMesh, AI health monitoring, Azure virtual machines, Hadoop File System (HDFS), High-Performance Computing with Ray.
+- Programming & platforms: Python, Java, SQL, Databricks, PySpark, Cloud deployment of AI models, MLOps, ModelMesh, AI health monitoring, Azure virtual machines, Hadoop File System (HDFS), High-Performance Computing with Ray. Very strong Python background, for both low-level and high-level programming.
 - Security & systems: AI Vulnerability Scanning, Vulnerability Fix Planning, Information security fundamentals; Linux, Windows, macOS (operating systems). Vulnerability scanning with Claude Mythos, through Anthropic's Cyber Verification Program (CVP).
 
 ## Personal skills

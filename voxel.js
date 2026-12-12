@@ -57,9 +57,8 @@ export const STORY_TOTAL = STORY_ENTRIES * STORY_DOTS;
 // Numbers per square in a graphic's pose(): x, y, z, depth, ink, size, boost.
 export const POSE = 7;
 
-// Squares a callout can light up at once (callouts.js: a project lights several), and so the most
-// windows a stop of the tour shows (tour.js): the technical skills have this many groups.
-export const MARKS = 7;
+// Squares a callout can light up at once (callouts.js: a project lights several).
+export const MARKS = 6;
 
 // The morph from one graphic to the next, in seconds: the old one fades into the travelling squares,
 // each square sets off within SPREAD (bottom first) and travels for TRAVEL, and the new one fades in
