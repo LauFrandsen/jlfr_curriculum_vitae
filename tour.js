@@ -258,8 +258,11 @@ function itemsOf(el) {
       return [
         { kind: textOf(el.querySelector('.role')), title: textOf(el.querySelector('h1')), note: textOf(el.querySelector('.contact li:last-child')) },
         { text: textOf(el.querySelector('.lead')) },
+        { text: textOf(el.querySelector('.pull')) },
+        // What I work across: the buckets' names in one window.
+        { kind: el.querySelector('.areas')?.getAttribute('aria-label') ?? '', chips: listOf(el.querySelectorAll('.area h3')) },
         { kind: chips?.getAttribute('aria-label') ?? '', chips: listOf(chips?.children ?? []) },
-      ];
+      ].filter((item) => item.title || item.text || item.chips?.length);
     }
     case 'experience':
       return [...el.querySelectorAll('.tl-item')].map((li) => {

@@ -1,6 +1,6 @@
 # Jonas Biune Frandsen
 
-> Senior AI Engineer at Heyra in Copenhagen, Denmark. Designs and builds AI and ML systems end-to-end, from problem to prototype to production: purely agentic flows and traditional ML wrapped in agents, document extraction and LLM evaluation. Earlier a data science consultant and team lead at Netcompany, where he took AI predictions for DSB's trains from a proof of concept to all of Denmark.
+> AI / ML Technical Generalist and Senior AI Engineer at Heyra in Copenhagen, Denmark. Designs and builds AI and ML systems end-to-end, from problem to prototype to production: purely agentic flows and traditional ML wrapped in agents, document extraction and LLM evaluation. Keeps up with a fast-moving field and takes new technology into use fast but safely: agentic coding on frontier and local models, spec-driven development, and vulnerability scanning with Claude Mythos through Anthropic's Cyber Verification Program. Earlier a data science consultant and team lead at Netcompany, where he took AI predictions for DSB's trains from a proof of concept to all of Denmark.
 
 This is Jonas's CV site. The page at https://laufrandsen.dk/ has the whole CV as text, behind an animated graphic and a guided tour meant for people; the same CV as plain markdown is in llms-full.txt, linked below.
 

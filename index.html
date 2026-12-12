@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f5f2ea">
-  <title>Jonas Biune Frandsen · Senior AI Engineer</title>
-  <meta name="description" content="Jonas Biune Frandsen: Senior AI Engineer in Copenhagen. Agentic AI, machine learning and data science, from problem to prototype to production.">
+  <title>Jonas Biune Frandsen · AI / ML Technical Generalist</title>
+  <meta name="description" content="Jonas Biune Frandsen: AI / ML Technical Generalist and Senior AI Engineer in Copenhagen. Agentic AI, machine learning and agentic development, from problem to prototype to production, fast and safely.">
   <meta name="author" content="Jonas Biune Frandsen">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Jonas Biune Frandsen · Senior AI Engineer">
-  <meta property="og:description" content="Enabling your data. Agentic AI, machine learning and data science, from problem to prototype to production.">
+  <meta property="og:title" content="Jonas Biune Frandsen · AI / ML Technical Generalist">
+  <meta property="og:description" content="Enabling your data. An AI / ML technical generalist: agentic AI, machine learning and agentic development, from problem to prototype to production, fast and safely.">
   <meta property="og:url" content="https://laufrandsen.dk/">
   <!-- Who this page is about, for search engines and AI agents (schema.org). Agents also have a guide
        in llms.txt and the whole CV as markdown in llms-full.txt. -->
@@ -17,11 +17,12 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://laufrandsen.dk/",
-    "dateModified": "2026-10-19",
+    "dateModified": "2026-12-12",
     "mainEntity": {
       "@type": "Person",
       "name": "Jonas Biune Frandsen",
       "jobTitle": "Senior AI Engineer",
+      "description": "AI / ML Technical Generalist: agentic AI, machine learning and agentic development, from problem to prototype to production, fast and safely.",
       "worksFor": { "@type": "Organization", "name": "Heyra", "url": "https://heyra.ai/" },
       "address": { "@type": "PostalAddress", "addressLocality": "Copenhagen", "addressCountry": "DK" },
       "email": "mailto:color@laufrandsen.dk",
@@ -33,22 +34,22 @@
         { "@type": "CollegeOrUniversity", "name": "University of Copenhagen" }
       ],
       "knowsLanguage": ["da", "en"],
-      "knowsAbout": ["Agentic AI", "Machine Learning", "Data Science", "LLM evaluation", "Document extraction", "MLOps", "Data Visualization"]
+      "knowsAbout": ["Agentic AI", "Machine Learning", "Data Science", "Agentic coding", "Spec-driven development", "Local models", "LLM evaluation", "Document extraction", "AI-assisted vulnerability scanning", "MLOps", "Data Visualization"]
     }
   }</script>
   <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="The CV as markdown">
   <!-- Each file is loaded under the site's version (set by tools/version.mjs when publishing), so a
        browser never mixes cached files from one publish with fresh ones from the next. -->
   <script type="importmap">{"imports": {
-    "./voxel.js": "./voxel.js?v=fb90d2cb3b",
-    "./tune.js": "./tune.js?v=fb90d2cb3b",
-    "./sound.js": "./sound.js?v=fb90d2cb3b",
-    "./callouts.js": "./callouts.js?v=fb90d2cb3b",
-    "./tour.js": "./tour.js?v=fb90d2cb3b",
-    "./graphics/orb.js": "./graphics/orb.js?v=fb90d2cb3b",
-    "./graphics/flower.js": "./graphics/flower.js?v=fb90d2cb3b"
+    "./voxel.js": "./voxel.js?v=37243a7264",
+    "./tune.js": "./tune.js?v=37243a7264",
+    "./sound.js": "./sound.js?v=37243a7264",
+    "./callouts.js": "./callouts.js?v=37243a7264",
+    "./tour.js": "./tour.js?v=37243a7264",
+    "./graphics/orb.js": "./graphics/orb.js?v=37243a7264",
+    "./graphics/flower.js": "./graphics/flower.js?v=37243a7264"
   }}</script>
-  <link rel="stylesheet" href="style.css?v=fb90d2cb3b">
+  <link rel="stylesheet" href="style.css?v=37243a7264">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -63,7 +64,7 @@
     <div class="voxel-slot" id="voxel-slot"></div>
     <div class="hero-text" data-voxel-clear>
       <p class="tagline">Enabling your data</p>
-      <p class="hero-name">Jonas Biune Frandsen · Senior AI Engineer</p>
+      <p class="hero-name"><span>Jonas Biune Frandsen</span> · <span>AI / ML Technical Generalist</span></p>
       <nav class="hero-links" aria-label="Profiles">
         <a href="https://www.linkedin.com/in/biunefrandsen" aria-label="LinkedIn" title="LinkedIn">
           <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="4.6" cy="4.6" r="2.3" fill="currentColor"/><path d="M2.6 8.6h4v12.8h-4zM9.4 8.6h3.8v1.8c.6-1.1 2-2.1 4.1-2.1 4.1 0 4.9 2.7 4.9 6.3v6.8h-4v-6c0-1.5 0-3.3-2-3.3s-2.4 1.6-2.4 3.2v6.1h-4z" fill="currentColor"/></svg>
@@ -141,28 +142,52 @@
          <strong> its title, the rest its text, and data-chips (split at " · ") a row of tags. -->
     <section id="hello" class="tour-only" data-tour-title="Hello" data-tour="A little about me first." hidden>
       <p data-kind="Hello" data-note="Copenhagen, Denmark"><strong>I'm Jonas</strong></p>
-      <p>I studied film and media before a master's in software design, where I specialised in AI and deep learning. Since then I've led the team that took train predictions for DSB from a proof of concept to all of Denmark, and today I build AI and ML systems at Heyra.</p>
+      <p>I studied film and media before a master's in software design, where I specialised in AI and deep learning. Since then I've led the team that took train predictions for DSB from a proof of concept to all of Denmark, and today I build AI and ML systems at Heyra, as a technical generalist who keeps up with a field that moves fast.</p>
       <p>I do my best work close to people: listening to what they actually need, explaining complex things plainly, and building what solves real problems rather than technical gimmicks.</p>
-      <p data-kind="In short" data-chips="Copenhagen · Danish and English · From film studies to AI · Team and project lead · Proactive"></p>
+      <p data-kind="In short" data-chips="Copenhagen · Danish and English · AI / ML generalist · From film studies to AI · Team and project lead · Proactive"></p>
     </section>
 
     <section id="about" class="intro reveal" data-tour-title="About" data-tour="Who I am and what I do, in short.">
       <h1>Jonas Biune Frandsen</h1>
-      <p class="role">Senior AI Engineer at <a href="https://heyra.ai/">Heyra</a></p>
+      <!-- The orb, still, for the printed CV's header (made of the same ink squares; hidden on screen). -->
+      <svg class="print-only print-orb" viewBox="3 20 114 80" aria-hidden="true"><path d="M54.5 93.3h0.8v0.8h-0.8zM58.1 95h0.8v0.8h-0.8zM54.3 95.9h0.8v0.8h-0.8zM45.9 93.6h0.8v0.8h-0.8zM41 89.1h0.8v0.8h-0.8zM45.6 85.7h0.8v0.8h-0.8zM57.5 86.5h0.8v0.8h-0.8zM67.5 91.1h0.8v0.8h-0.8zM66.7 95.7h0.8v0.8h-0.8zM34.9 83.7h0.8v0.8h-0.8zM44.8 79.9h0.8v0.8h-0.8zM62.6 82.5h0.8v0.8h-0.8zM74.3 89.5h0.8v0.8h-0.8zM31.9 78.4h0.8v0.8h-0.8zM46.5 75.1h0.8v0.8h-0.8zM68 79.5h0.8v0.8h-0.8zM79.4 88.1h0.8v0.8h-0.8zM30.7 73.4h0.8v0.8h-0.8zM49.7 70.9h0.8v0.8h-0.8zM73.3 77.1h0.8v0.8h-0.8zM83.1 86.9h0.8v0.8h-0.8zM31 68.5h0.8v0.8h-0.8zM53.8 67.4h0.8v0.8h-0.8zM78.5 75.2h0.8v0.8h-0.8zM85.5 85.8h0.8v0.8h-0.8zM32.5 63.9h0.8v0.8h-0.8zM58.6 64.3h0.8v0.8h-0.8zM83.2 73.7h0.8v0.8h-0.8zM35.1 59.6h0.8v0.8h-0.8zM63.8 61.7h0.8v0.8h-0.8zM87.3 72.4h0.8v0.8h-0.8zM23 63h0.8v0.8h-0.8zM38.7 55.7h0.8v0.8h-0.8zM69.2 59.5h0.8v0.8h-0.8zM90.7 71.3h0.8v0.8h-0.8zM23.4 58.1h0.8v0.8h-0.8zM43 52.1h0.8v0.8h-0.8zM74.5 57.7h0.8v0.8h-0.8zM93.3 70.2h0.8v0.8h-0.8zM24.8 53.4h0.8v0.8h-0.8zM47.9 49h0.8v0.8h-0.8zM79.5 56.2h0.8v0.8h-0.8zM95 69h0.8v0.8h-0.8zM27.2 48.9h0.8v0.8h-0.8zM53.2 46.3h0.8v0.8h-0.8zM84.1 54.9h0.8v0.8h-0.8zM30.4 44.8h0.8v0.8h-0.8zM58.7 43.9h0.8v0.8h-0.8zM88 53.8h0.8v0.8h-0.8zM34.3 41h0.8v0.8h-0.8zM64.1 41.9h0.8v0.8h-0.8zM91.2 52.7h0.8v0.8h-0.8zM38.9 37.6h0.8v0.8h-0.8zM69.4 40.2h0.8v0.8h-0.8zM93.4 51.6h0.8v0.8h-0.8zM43.9 34.6h0.8v0.8h-0.8zM74.2 38.7h0.8v0.8h-0.8zM94.7 50.4h0.8v0.8h-0.8zM49.1 32h0.8v0.8h-0.8zM78.4 37.4h0.8v0.8h-0.8zM33.6 33.3h0.8v0.8h-0.8zM54.4 29.8h0.8v0.8h-0.8zM81.7 36.3h0.8v0.8h-0.8zM37.9 29.9h0.8v0.8h-0.8zM59.5 28h0.8v0.8h-0.8zM84 35.1h0.8v0.8h-0.8zM42.8 26.9h0.8v0.8h-0.8zM64.1 26.5h0.8v0.8h-0.8zM85 33.8h0.8v0.8h-0.8zM48.3 24.6h0.8v0.8h-0.8zM67.9 25.4h0.8v0.8h-0.8zM54.1 23.1h0.8v0.8h-0.8zM70.3 24.6h0.8v0.8h-0.8z" fill="currentColor" opacity="0.22"/><path d="M111.2 39.1h0.7v0.7h-0.7zM110.7 38.1h0.9v0.9h-0.9zM110.1 37.4h0.9v0.9h-0.9zM109.3 36.7h0.9v0.9h-0.9zM108.4 36h0.9v0.9h-0.9zM107.3 35.5h0.9v0.9h-0.9zM106 35h0.9v0.9h-0.9zM104.7 34.7h0.9v0.9h-0.9zM103.1 34.4h0.9v0.9h-0.9zM101.4 34.1h0.9v0.9h-0.9zM99.6 34h0.9v0.9h-0.9zM97.7 33.9h0.9v0.9h-0.9zM95.6 34h0.9v0.9h-0.9zM93.4 34.1h0.9v0.9h-0.9zM91.1 34.3h0.9v0.9h-0.9zM88.7 34.6h0.9v0.9h-0.9zM86.2 34.9h0.9v0.9h-0.9zM83.6 35.4h0.9v0.9h-0.9zM81 35.9h0.9v0.9h-0.9zM78.2 36.5h0.9v0.9h-0.9zM75.4 37.1h0.9v0.9h-0.9zM72.6 37.9h0.9v0.9h-0.9zM69.7 38.7h0.9v0.9h-0.9zM66.8 39.6h0.9v0.9h-0.9zM63.8 40.5h0.9v0.9h-0.9zM60.9 41.5h0.9v0.9h-0.9zM57.9 42.6h0.9v0.9h-0.9zM54.9 43.7h0.9v0.9h-0.9zM52 44.9h0.9v0.9h-0.9zM49.1 46.1h0.9v0.9h-0.9zM46.2 47.4h0.9v0.9h-0.9zM43.4 48.7h0.9v0.9h-0.9zM40.6 50.1h0.9v0.9h-0.9zM37.8 51.4h0.9v0.9h-0.9zM35.2 52.8h0.9v0.9h-0.9zM32.6 54.2h0.9v0.9h-0.9zM30.1 55.7h0.9v0.9h-0.9zM27.7 57.1h0.9v0.9h-0.9zM25.4 58.6h0.9v0.9h-0.9zM23.3 60.1h0.9v0.9h-0.9zM21.2 61.5h0.9v0.9h-0.9zM19.3 63h0.9v0.9h-0.9zM17.5 64.4h0.9v0.9h-0.9zM15.8 65.8h0.9v0.9h-0.9zM14.3 67.3h0.9v0.9h-0.9zM12.9 68.6h0.9v0.9h-0.9zM11.7 70h0.9v0.9h-0.9zM10.6 71.3h0.9v0.9h-0.9zM9.7 72.6h0.9v0.9h-0.9zM9 73.8h0.9v0.9h-0.9zM8.4 75h0.9v0.9h-0.9zM8 76.2h0.9v0.9h-0.9zM7.7 77.2h0.9v0.9h-0.9zM7.7 78.3h0.9v0.9h-0.9zM7.7 79.2h0.9v0.9h-0.9zM8 80.1h0.9v0.9h-0.9zM8.5 81.1h0.7v0.7h-0.7zM9.1 81.8h0.7v0.7h-0.7zM9.9 82.5h0.7v0.7h-0.7zM10.8 83.2h0.7v0.7h-0.7zM11.9 83.7h0.7v0.7h-0.7zM13.2 84.2h0.7v0.7h-0.7zM14.5 84.5h0.7v0.7h-0.7zM16.1 84.8h0.7v0.7h-0.7zM17.8 85.1h0.7v0.7h-0.7zM19.6 85.2h0.7v0.7h-0.7zM21.5 85.3h0.7v0.7h-0.7zM23.6 85.2h0.7v0.7h-0.7zM25.8 85.1h0.7v0.7h-0.7zM28.1 84.9h0.7v0.7h-0.7zM99.9 56.2h0.7v0.7h-0.7zM101.7 54.8h0.7v0.7h-0.7zM103.4 53.4h0.7v0.7h-0.7zM104.9 51.9h0.7v0.7h-0.7zM107.5 49.2h0.7v0.7h-0.7zM108.6 47.9h0.7v0.7h-0.7zM109.5 46.6h0.7v0.7h-0.7zM110.2 45.4h0.7v0.7h-0.7zM110.8 44.2h0.7v0.7h-0.7zM111.2 43h0.7v0.7h-0.7zM111.5 42h0.7v0.7h-0.7zM111.5 40.9h0.7v0.7h-0.7zM111.5 40h0.7v0.7h-0.7zM101.2 82.4h0.7v0.7h-0.7zM101.3 81.6h0.9v0.9h-0.9zM101.3 80.9h0.9v0.9h-0.9zM101.1 80h0.9v0.9h-0.9zM100.7 79.1h0.9v0.9h-0.9zM100.1 78.1h0.9v0.9h-0.9zM99.4 76.9h0.9v0.9h-0.9zM98.4 75.7h0.9v0.9h-0.9zM97.2 74.4h0.9v0.9h-0.9zM95.8 73.1h0.9v0.9h-0.9zM94.3 71.6h0.9v0.9h-0.9zM92.6 70.1h0.9v0.9h-0.9zM90.7 68.6h0.9v0.9h-0.9zM88.7 67h0.9v0.9h-0.9zM86.5 65.4h0.9v0.9h-0.9zM84.2 63.8h0.9v0.9h-0.9zM81.8 62.1h0.9v0.9h-0.9zM79.3 60.4h0.9v0.9h-0.9zM76.7 58.7h0.9v0.9h-0.9zM74 57h0.9v0.9h-0.9zM71.2 55.4h0.9v0.9h-0.9zM68.4 53.7h0.9v0.9h-0.9zM65.5 52.1h0.9v0.9h-0.9zM62.6 50.5h0.9v0.9h-0.9zM59.7 49h0.9v0.9h-0.9zM56.8 47.5h0.9v0.9h-0.9zM53.9 46h0.9v0.9h-0.9zM51 44.7h0.9v0.9h-0.9zM48.2 43.4h0.9v0.9h-0.9zM45.4 42.2h0.9v0.9h-0.9zM42.7 41h0.9v0.9h-0.9zM40 40h0.9v0.9h-0.9zM37.5 39.1h0.9v0.9h-0.9zM35.1 38.2h0.9v0.9h-0.9zM32.8 37.5h0.9v0.9h-0.9zM30.6 36.8h0.9v0.9h-0.9zM28.6 36.3h0.9v0.9h-0.9zM26.7 35.9h0.9v0.9h-0.9zM23.4 35.4h0.9v0.9h-0.9zM22 35.4h0.9v0.9h-0.9zM20.8 35.4h0.9v0.9h-0.9zM19.8 35.6h0.9v0.9h-0.9zM19 35.9h0.9v0.9h-0.9zM18.4 36.3h0.9v0.9h-0.9zM18 36.8h0.9v0.9h-0.9zM17.9 37.6h0.7v0.7h-0.7zM17.9 38.3h0.7v0.7h-0.7zM18.1 39.2h0.7v0.7h-0.7zM18.5 40.1h0.7v0.7h-0.7zM19.1 41.1h0.7v0.7h-0.7zM19.8 42.3h0.7v0.7h-0.7zM20.8 43.5h0.7v0.7h-0.7zM22 44.8h0.7v0.7h-0.7zM23.4 46.1h0.7v0.7h-0.7zM90.6 82.9h0.7v0.7h-0.7zM92.5 83.3h0.7v0.7h-0.7zM94.2 83.6h0.7v0.7h-0.7zM95.8 83.8h0.7v0.7h-0.7zM97.2 83.8h0.7v0.7h-0.7zM98.4 83.8h0.7v0.7h-0.7zM99.4 83.6h0.7v0.7h-0.7zM100.2 83.3h0.7v0.7h-0.7zM100.8 82.9h0.7v0.7h-0.7z" fill="currentColor" opacity="0.55"/><path d="M50.9 95.5h0.9v0.9h-0.9zM58.8 96.5h0.9v0.9h-0.9zM45.5 93.7h1v1h-1zM54.2 95.8h1.1v1.1h-1.1zM39.7 90.8h0.9v0.9h-0.9zM64.3 96.1h1v1h-1zM47.9 93.9h1.1v1.1h-1.1zM59.2 95.7h1.2v1.2h-1.2zM41 90.9h1.1v1.1h-1.1zM70 95h1v1h-1zM52.2 94h1.3v1.3h-1.3zM34.8 86.9h1v1h-1zM65 95h1.2v1.2h-1.2zM44.2 91.2h1.3v1.3h-1.3zM75.3 93h0.9v0.9h-0.9zM57.7 93.8h1.3v1.3h-1.3zM36.7 87.2h1.2v1.2h-1.2zM71 93.7h1.2v1.2h-1.2zM49.1 91.4h1.4v1.4h-1.4zM30.8 82.5h1v1h-1zM64 93.2h1.4v1.4h-1.4zM40.3 87.7h1.4v1.4h-1.4zM76.8 91.7h1.1v1.1h-1.1zM55 91.4h1.5v1.5h-1.5zM32.7 83h1.2v1.2h-1.2zM70.5 92h1.3v1.3h-1.3zM45.4 88.1h1.5v1.5h-1.5zM81.7 89.1h0.9v0.9h-0.9zM27.5 77.8h1v1h-1zM61.8 90.9h1.5v1.5h-1.5zM36.3 83.7h1.4v1.4h-1.4zM76.8 90.2h1.3v1.3h-1.3zM51.6 88.3h1.6v1.6h-1.6zM29.2 78.5h1.2v1.2h-1.2zM68.8 89.9h1.5v1.5h-1.5zM41.4 84.3h1.6v1.6h-1.6zM82.3 87.6h1.1v1.1h-1.1zM25.1 72.9h0.9v0.9h-0.9zM58.7 88.1h1.7v1.7h-1.7zM32.6 79.3h1.4v1.4h-1.4zM75.6 88.2h1.4v1.4h-1.4zM47.8 84.8h1.7v1.7h-1.7zM86.8 84.4h1v1h-1zM26.3 73.6h1.2v1.2h-1.2zM66.1 87.3h1.7v1.7h-1.7zM37.5 80.1h1.6v1.6h-1.6zM81.8 85.9h1.3v1.3h-1.3zM23.5 67.9h0.9v0.9h-0.9zM55 84.8h1.8v1.8h-1.8zM29.2 74.6h1.4v1.4h-1.4zM73.4 86h1.6v1.6h-1.6zM43.8 80.8h1.8v1.8h-1.8zM87 82.9h1.2v1.2h-1.2zM24.2 68.7h1.1v1.1h-1.1zM62.7 84.4h1.8v1.8h-1.8zM33.8 75.6h1.6v1.6h-1.6zM80.2 83.9h1.5v1.5h-1.5zM51 81.1h1.9v1.9h-1.9zM90.8 79.2h1v1h-1zM26.5 69.7h1.4v1.4h-1.4zM70.5 83.3h1.8v1.8h-1.8zM39.8 76.5h1.8v1.8h-1.8zM86.1 81.1h1.3v1.3h-1.3zM22.9 63.7h1v1h-1zM58.8 81h1.9v1.9h-1.9zM30.5 70.8h1.6v1.6h-1.6zM77.8 81.5h1.7v1.7h-1.7zM46.9 77.1h1.9v1.9h-1.9zM90.7 77.7h1.2v1.2h-1.2zM24.5 64.7h1.3v1.3h-1.3zM66.9 80.2h1.9v1.9h-1.9zM36.1 71.9h1.8v1.8h-1.8zM84.3 79h1.5v1.5h-1.5zM22.6 58.7h0.9v0.9h-0.9zM54.7 77.2h2v2h-2zM93.7 73.6h0.9v0.9h-0.9zM27.9 65.9h1.5v1.5h-1.5zM74.6 78.8h1.8v1.8h-1.8zM42.9 72.7h1.9v1.9h-1.9zM89.6 75.9h1.3v1.3h-1.3zM23.4 59.7h1.2v1.2h-1.2zM62.9 76.8h2v2h-2zM32.9 67h1.7v1.7h-1.7zM81.7 76.6h1.7v1.7h-1.7zM50.5 73.1h2v2h-2zM93.5 72.1h1.1v1.1h-1.1zM26 60.8h1.4v1.4h-1.4zM71 75.7h1.9v1.9h-1.9zM39.2 68h1.9v1.9h-1.9zM87.7 73.8h1.5v1.5h-1.5zM23.1 54.7h1.1v1.1h-1.1zM58.7 73h2.1v2.1h-2.1zM95.6 67.7h0.9v0.9h-0.9zM30.3 62h1.7v1.7h-1.7zM78.5 73.9h1.8v1.8h-1.8zM46.5 68.6h2v2h-2zM92.3 70.2h1.3v1.3h-1.3zM24.9 55.8h1.3v1.3h-1.3zM66.9 72.2h2v2h-2zM36 63.1h1.9v1.9h-1.9zM85 71.3h1.7v1.7h-1.7zM23.8 49.9h1v1h-1zM54.5 68.8h2.1v2.1h-2.1zM95.3 66.1h1.1v1.1h-1.1zM28.4 57h1.6v1.6h-1.6zM74.7 70.7h2v2h-2zM42.9 64h2v2h-2zM90.3 68.1h1.5v1.5h-1.5zM24.8 50.8h1.2v1.2h-1.2zM62.7 68.3h2.1v2.1h-2.1zM96.5 61.6h0.9v0.9h-0.9zM33.5 58.2h1.8v1.8h-1.8zM81.8 68.5h1.8v1.8h-1.8zM25.5 45.2h0.9v0.9h-0.9zM50.6 64.3h2.1v2.1h-2.1zM94.1 64.3h1.3v1.3h-1.3zM27.4 52h1.5v1.5h-1.5zM70.7 67.2h2.1v2.1h-2.1zM39.8 59.1h2v2h-2zM87.6 65.6h1.7v1.7h-1.7zM25.6 46h1.1v1.1h-1.1zM58.6 64.1h2.1v2.1h-2.1zM96.1 60h1.1v1.1h-1.1zM31.7 53.1h1.7v1.7h-1.7zM78 65.3h2v2h-2zM47 59.6h2.1v2.1h-2.1zM92 62.1h1.5v1.5h-1.5zM27.4 47h1.4v1.4h-1.4zM66.6 63.3h2.1v2.1h-2.1zM96.3 55.3h0.9v0.9h-0.9zM37.4 54.1h1.9v1.9h-1.9zM84.3 62.8h1.8v1.8h-1.8zM27.4 41.5h1v1h-1zM54.7 59.7h2.1v2.1h-2.1zM94.7 58h1.3v1.3h-1.3zM30.9 48.1h1.6v1.6h-1.6zM74 61.8h2v2h-2zM44.1 54.8h2v2h-2zM89.2 59.5h1.6v1.6h-1.6zM28.4 42.3h1.3v1.3h-1.3zM62.5 59.1h2.1v2.1h-2.1zM95.7 53.6h1.1v1.1h-1.1zM35.9 49.1h1.8v1.8h-1.8zM80.6 59.5h1.9v1.9h-1.9zM30 37.2h0.9v0.9h-0.9zM51.4 55h2.1v2.1h-2.1zM92.6 55.8h1.4v1.4h-1.4zM31.1 43.3h1.5v1.5h-1.5zM70 57.8h2.1v2.1h-2.1zM95 48.9h0.9v0.9h-0.9zM41.9 49.8h2v2h-2zM85.9 56.6h1.8v1.8h-1.8zM30.4 37.8h1.2v1.2h-1.2zM58.9 54.6h2.1v2.1h-2.1zM94.2 51.6h1.2v1.2h-1.2zM35.3 44.2h1.7v1.7h-1.7zM76.6 55.8h2v2h-2zM48.7 50.1h2.1v2.1h-2.1zM89.6 53.1h1.6v1.6h-1.6zM32.4 38.6h1.4v1.4h-1.4zM66.1 53.5h2.1v2.1h-2.1zM94.1 47.1h1v1h-1zM40.7 44.9h1.9v1.9h-1.9zM82.1 53.2h1.9v1.9h-1.9zM33.4 33.7h1.1v1.1h-1.1zM55.8 49.8h2.1v2.1h-2.1zM91.8 49.1h1.4v1.4h-1.4zM35.9 39.4h1.6v1.6h-1.6zM72.7 51.7h2v2h-2zM92.4 42.5h0.9v0.9h-0.9zM46.9 45.1h2v2h-2zM86.1 49.9h1.7v1.7h-1.7zM34.8 34.3h1.3v1.3h-1.3zM62.7 48.9h2.1v2.1h-2.1zM92.2 44.9h1.2v1.2h-1.2zM40.7 40h1.8v1.8h-1.8zM78.1 49.3h1.9v1.9h-1.9zM37.3 30.1h1v1h-1zM53.5 44.9h2v2h-2zM88.5 46.2h1.5v1.5h-1.5zM37.8 34.9h1.5v1.5h-1.5zM69 47.3h2v2h-2zM91 40.5h1v1h-1zM46.4 40.2h1.9v1.9h-1.9zM82.2 46.3h1.8v1.8h-1.8zM38.3 30.4h1.2v1.2h-1.2zM60 44h2v2h-2zM89.2 42.2h1.4v1.4h-1.4zM42 35.4h1.7v1.7h-1.7zM74.2 45h1.9v1.9h-1.9zM42.1 26.9h1v1h-1zM88.3 36.2h0.9v0.9h-0.9zM52.4 39.9h1.9v1.9h-1.9zM84.6 42.8h1.6v1.6h-1.6zM41 30.9h1.4v1.4h-1.4zM65.9 42.4h2v2h-2zM88.2 38h1.2v1.2h-1.2zM47.2 35.4h1.8v1.8h-1.8zM78 42h1.8v1.8h-1.8zM43.1 27.1h1.2v1.2h-1.2zM84.4 32.2h0.9v0.9h-0.9zM58.4 38.9h1.9v1.9h-1.9zM85.2 38.9h1.5v1.5h-1.5zM45 31.1h1.6v1.6h-1.6zM70.7 40.1h1.9v1.9h-1.9zM47.8 24.5h1v1h-1zM85.6 33.9h1.1v1.1h-1.1zM52.9 34.9h1.8v1.8h-1.8zM80 38.6h1.7v1.7h-1.7zM45.8 27.4h1.3v1.3h-1.3zM63.8 37.2h1.9v1.9h-1.9zM83.9 34.8h1.3v1.3h-1.3zM50.1 30.9h1.6v1.6h-1.6zM73.8 37.1h1.8v1.8h-1.8zM49.3 24.6h1.1v1.1h-1.1zM81.7 30.2h1v1h-1zM58.5 33.6h1.8v1.8h-1.8zM79.9 34.7h1.5v1.5h-1.5zM50.2 27.4h1.5v1.5h-1.5zM74.9 25.9h0.9v0.9h-0.9zM67.8 34.5h1.8v1.8h-1.8zM54.5 23h1v1h-1zM80.6 30.9h1.2v1.2h-1.2zM55.8 30h1.7v1.7h-1.7zM66.7 23.3h0.9v0.9h-0.9zM74.7 33.3h1.6v1.6h-1.6zM53.1 24.8h1.3v1.3h-1.3zM76.6 27h1.1v1.1h-1.1zM63.4 31.3h1.7v1.7h-1.7zM60.3 22.7h1v1h-1zM77 30.4h1.4v1.4h-1.4zM56.4 26.9h1.5v1.5h-1.5zM70.3 24.3h1v1h-1zM69.6 30.7h1.6v1.6h-1.6zM58.2 23.6h1.2v1.2h-1.2zM74.7 27.2h1.2v1.2h-1.2zM62.1 28h1.6v1.6h-1.6zM65.2 23.5h1.1v1.1h-1.1zM71.4 28.4h1.4v1.4h-1.4zM61.2 25.1h1.4v1.4h-1.4zM69.3 25.2h1.2v1.2h-1.2zM66.5 26.5h1.4v1.4h-1.4zM104.9 49.2h3.4v3.4h-3.4zM23.7 34.4h3.4v3.4h-3.4z" fill="currentColor"/></svg>
+      <p class="role">AI / ML Technical Generalist - Senior AI Engineer at <a href="https://heyra.ai/">Heyra</a></p>
       <ul class="contact">
         <li><a href="mailto:color@laufrandsen.dk">color@laufrandsen.dk</a></li>
-        <li><a href="https://www.linkedin.com/in/biunefrandsen">LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/biunefrandsen"><span class="screen-only">LinkedIn</span><span class="print-only">linkedin.com/in/biunefrandsen</span></a></li>
+        <li class="print-only print-link">Interactive CV: <a href="https://laufrandsen.dk/">laufrandsen.dk</a></li>
         <li><a href="tel:+4541667726">+45 41 66 77 26</a></li>
         <li>Copenhagen, Denmark</li>
       </ul>
-      <p class="print-only print-link">Interactive version: laufrandsen.dk</p>
 
-      <p class="lead">Designing and building AI and ML systems end-to-end, from problem to prototype to production. I build both purely agentic flows and traditional ML wrapped in agents, delivering the real AI experience: chat with your data and get predictive insights from the same system.</p>
-      <p>Passionate and results-driven AI Engineer &amp; Data Scientist with a solid background in software development. As both a Data Scientist and Team Lead on a DSB x Netcompany project, I took part in developing and implementing AI-driven predictions for Danish trains, a solution with customers in all of Denmark. That experience taught me to run Proof of Concept projects and scale them into machine learning solutions that deliver tangible business value through productionised models.</p>
-      <p>I have worked with traditional ML such as predictive maintenance, data clustering, classifiers, time-series prediction and regression, as well as Deep Learning, where my expertise has been computer vision. I have strong experience with LLMs, including agentic workflows, document extraction and LLM evaluation.</p>
-      <p>I thrive in collaborative teams, using a strong technical foundation and a versatile skill set to move projects forward. I'm proactive by nature, taking initiative so goals are met and obstacles are dealt with promptly.</p>
-      <ul class="chips" aria-label="Specialised in">
-        <li>Agentic AI</li><li>Machine Learning</li><li>Data Science</li><li>Team-leading</li><li>Software Development</li><li>Data Visualization</li>
+      <p class="lead">Strong AI / ML Technical Generalist with the ability to actually keep up with the fast-moving world of AI. I understand and take up new ways of working as they arrive, and figure out how to get the most out of new technologies while still keeping safe.</p>
+      <p class="pull">"AI right now is a race car with no seatbelt. What matters most to me is being the race driver who actually knows how to drive it: fast, but safely, all the way to the destination."</p>
+      <p class="print-hide">I design and build AI and ML systems end-to-end, from problem to prototype to production. I build both purely agentic flows and traditional ML wrapped in agents, delivering the real AI experience: chat with your data and get predictive insights from the same system.</p>
+      <p class="print-hide">With a solid background in software development, I was both Data Scientist and Team Lead on a DSB x Netcompany project, where I took part in developing and implementing AI-driven predictions for Danish trains, a solution with customers in all of Denmark. That experience taught me to run Proof of Concept projects and scale them into machine learning solutions that deliver tangible business value through productionised models.</p>
+
+      <!-- What I work across, in four buckets (the tour shows each as a window; callouts.js leaves them be). -->
+      <div class="areas" role="group" aria-label="What I work across">
+        <div class="area">
+          <h3>Agentic AI &amp; LLM systems</h3>
+          <p>Agentic workflows, document extraction and LLM evaluation, on the frontier labs' models and on local ones.</p>
+        </div>
+        <div class="area">
+          <h3>Machine learning &amp; data science</h3>
+          <p>Models in production for time series, classification and predictive maintenance, and deep learning, where my expertise has been computer vision.</p>
+        </div>
+        <div class="area">
+          <h3>Agentic development</h3>
+          <p>Agentic coding with frontier and local models, from harness setup to benchmarking. Quick to get going in new ways of working, such as spec-driven development.</p>
+        </div>
+        <div class="area">
+          <h3>Security &amp; safe adoption</h3>
+          <p>Using Claude Mythos through Anthropic's Cyber Verification Program (CVP) to scan software for vulnerabilities and plan how to fix them.</p>
+        </div>
+      </div>
+
+      <p class="print-hide">I thrive in collaborative teams, using a strong technical foundation and a versatile skill set to move projects forward. I'm proactive by nature, taking initiative so goals are met and obstacles are dealt with promptly.</p>
+      <ul class="chips print-hide" aria-label="Specialised in">
+        <li>Agentic AI</li><li>Agentic Coding</li><li>Machine Learning</li><li>Data Science</li><li>Local Models</li><li>Team-leading</li><li>Software Development</li><li>Data Visualization</li>
       </ul>
     </section>
 
@@ -179,7 +204,7 @@
             <li>Trusted advisor on fast-moving AI technologies, making sure the AI we build delivers tangible business value rather than novelty</li>
             <li>Focus on agentic workflows, machine learning, decision intelligence, document extraction and LLM evaluations</li>
             <li>Laying the data foundations that keep AI and ML systems reliable in production</li>
-            <li>Spec-driven development and agentic coding workflows, moving from a clear spec to shipped AI and ML fast</li>
+            <li>Agentic coding workflows and new systems for agentic development such as spec-driven development, moving from a clear spec to shipped AI and ML fast</li>
           </ul>
         </li>
         <li class="tl-item" data-drop>
@@ -252,7 +277,7 @@
         </ul>
         </div>
       </article>
-      <article class="project print-hide" data-drop>
+      <article class="project" data-drop>
         <span class="tl-marker" aria-hidden="true"></span>
         <h3><button class="project-open" type="button">DSB AI predictions for trains</button></h3>
         <p class="tl-meta">DSB x Netcompany · <span class="tl-date">Dec 2023 – 2025</span></p>
@@ -277,14 +302,26 @@
         <div class="skill-group">
           <h3>LLMs &amp; AI agents</h3>
           <ul class="chips">
-            <li>LangChain</li><li>LlamaIndex</li><li>PydanticAI</li><li>MCP</li><li>RAG</li><li>Vector Databases</li><li>Prompt Engineering</li><li>Few-shot Prompting</li><li>Structured Output</li><li>Fine-tuning</li><li>Synthetic Data Generation</li><li>Langfuse</li><li>RAGAS</li><li>Human-in-the-loop Evaluation</li><li>Document Extraction</li><li>Claude Code</li>
+            <li>LangChain</li><li>LlamaIndex</li><li>PydanticAI</li><li>MCP</li><li>RAG</li><li>Vector Databases</li><li>Prompt Engineering</li><li>Few-shot Prompting</li><li>Structured Output</li><li>Fine-tuning</li><li>Synthetic Data Generation</li><li>Document Extraction</li>
           </ul>
-          <p class="note">Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta).</p>
+          <p class="note">Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta), and with running models locally.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Agentic development</h3>
+          <ul class="chips">
+            <li>Claude Code</li><li>Agentic Coding</li><li>Spec-driven Development</li><li>Local Models</li><li>Agent Harness Setup</li><li>Model Benchmarking</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Evals &amp; observability</h3>
+          <ul class="chips">
+            <li>LLM Evaluation</li><li>Langfuse</li><li>RAGAS</li><li>Human-in-the-loop Evaluation</li>
+          </ul>
         </div>
         <div class="skill-group">
           <h3>Data science &amp; ML</h3>
           <ul class="chips">
-            <li>Deep Learning</li><li>Traditional ML</li><li>Neuroevolution</li><li>Statistical Analysis</li><li>MLflow</li>
+            <li>Deep Learning</li><li>Computer Vision</li><li>Traditional ML</li><li>Time-series Prediction</li><li>Predictive Maintenance</li><li>Statistical Analysis</li><li>MLflow</li><li>Neuroevolution</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -295,22 +332,17 @@
           <p class="note">Very strong Python background, for both low-level and high-level programming.</p>
         </div>
         <div class="skill-group">
-          <h3>Cloud &amp; MLOps</h3>
+          <h3>Cloud, MLOps &amp; big data</h3>
           <ul class="chips">
-            <li>Databricks</li><li>Cloud deployment of AI models</li><li>MLOps</li><li>ModelMesh</li><li>AI health monitoring</li><li>Azure virtual machines</li>
+            <li>Databricks</li><li>PySpark</li><li>Cloud deployment of AI models</li><li>MLOps</li><li>ModelMesh</li><li>AI health monitoring</li><li>Azure virtual machines</li><li>Hadoop File System (HDFS)</li><li>High-Performance Computing with Ray</li>
           </ul>
         </div>
         <div class="skill-group">
-          <h3>Big data</h3>
+          <h3>Security &amp; systems</h3>
           <ul class="chips">
-            <li>PySpark</li><li>Hadoop File System (HFS)</li><li>High-Performance Computing with Ray</li>
+            <li>AI Vulnerability Scanning</li><li>Vulnerability Fix Planning</li><li>Information security fundamentals</li><li data-category="Operating systems">Linux</li><li data-category="Operating systems">Windows</li><li data-category="Operating systems">macOS</li>
           </ul>
-        </div>
-        <div class="skill-group">
-          <h3>Systems &amp; security</h3>
-          <ul class="chips">
-            <li data-category="Operating systems">Linux</li><li data-category="Operating systems">Windows</li><li data-category="Operating systems">macOS</li><li>Information security fundamentals</li>
-          </ul>
+          <p class="note">Vulnerability scanning with Claude Mythos, through Anthropic's Cyber Verification Program (CVP).</p>
         </div>
       </div>
     </section>
@@ -343,7 +375,7 @@
         <div class="trait">
           <h3>Problem-solving &amp; adaptability</h3>
           <ul>
-            <li>Analytical thinker who quickly learns and applies new technologies and methods</li>
+            <li>Analytical thinker who quickly learns and applies new technologies, methods and ways of working</li>
             <li>Highly flexible when project requirements, technologies or the organisation around a project change</li>
           </ul>
         </div>
@@ -368,7 +400,7 @@
         <li><a href="tel:+4541667726">+45 41 66 77 26</a></li>
       </ul>
       <button class="pdf-button" id="pdf-button" type="button">Save as PDF</button>
-      <p class="updated">CV last updated June 2026</p>
+      <p class="updated">CV last updated December 2026</p>
     </footer>
   </main>
 
@@ -381,6 +413,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="page.js?v=fb90d2cb3b"></script>
+  <script type="module" src="page.js?v=37243a7264"></script>
 </body>
 </html>

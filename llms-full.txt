@@ -1,27 +1,45 @@
 # Jonas Biune Frandsen: CV
 
-> Jonas Biune Frandsen: Senior AI Engineer in Copenhagen. Agentic AI, machine learning and data science, from problem to prototype to production.
+> Jonas Biune Frandsen: AI / ML Technical Generalist and Senior AI Engineer in Copenhagen. Agentic AI, machine learning and agentic development, from problem to prototype to production, fast and safely.
 
-The CV at https://laufrandsen.dk/, as plain markdown, made from the page itself. CV last updated June 2026.
+The CV at https://laufrandsen.dk/, as plain markdown, made from the page itself. CV last updated December 2026.
 
 ## About
 
-Senior AI Engineer at [Heyra](https://heyra.ai/)
+AI / ML Technical Generalist - Senior AI Engineer at [Heyra](https://heyra.ai/)
 
 - [color@laufrandsen.dk](mailto:color@laufrandsen.dk)
 - [LinkedIn](https://www.linkedin.com/in/biunefrandsen)
 - [+45 41 66 77 26](tel:+4541667726)
 - Copenhagen, Denmark
 
-Designing and building AI and ML systems end-to-end, from problem to prototype to production. I build both purely agentic flows and traditional ML wrapped in agents, delivering the real AI experience: chat with your data and get predictive insights from the same system.
+Strong AI / ML Technical Generalist with the ability to actually keep up with the fast-moving world of AI. I understand and take up new ways of working as they arrive, and figure out how to get the most out of new technologies while still keeping safe.
 
-Passionate and results-driven AI Engineer & Data Scientist with a solid background in software development. As both a Data Scientist and Team Lead on a DSB x Netcompany project, I took part in developing and implementing AI-driven predictions for Danish trains, a solution with customers in all of Denmark. That experience taught me to run Proof of Concept projects and scale them into machine learning solutions that deliver tangible business value through productionised models.
+"AI right now is a race car with no seatbelt. What matters most to me is being the race driver who actually knows how to drive it: fast, but safely, all the way to the destination."
 
-I have worked with traditional ML such as predictive maintenance, data clustering, classifiers, time-series prediction and regression, as well as Deep Learning, where my expertise has been computer vision. I have strong experience with LLMs, including agentic workflows, document extraction and LLM evaluation.
+I design and build AI and ML systems end-to-end, from problem to prototype to production. I build both purely agentic flows and traditional ML wrapped in agents, delivering the real AI experience: chat with your data and get predictive insights from the same system.
+
+With a solid background in software development, I was both Data Scientist and Team Lead on a DSB x Netcompany project, where I took part in developing and implementing AI-driven predictions for Danish trains, a solution with customers in all of Denmark. That experience taught me to run Proof of Concept projects and scale them into machine learning solutions that deliver tangible business value through productionised models.
+
+### Agentic AI & LLM systems
+
+Agentic workflows, document extraction and LLM evaluation, on the frontier labs' models and on local ones.
+
+### Machine learning & data science
+
+Models in production for time series, classification and predictive maintenance, and deep learning, where my expertise has been computer vision.
+
+### Agentic development
+
+Agentic coding with frontier and local models, from harness setup to benchmarking. Quick to get going in new ways of working, such as spec-driven development.
+
+### Security & safe adoption
+
+Using Claude Mythos through Anthropic's Cyber Verification Program (CVP) to scan software for vulnerabilities and plan how to fix them.
 
 I thrive in collaborative teams, using a strong technical foundation and a versatile skill set to move projects forward. I'm proactive by nature, taking initiative so goals are met and obstacles are dealt with promptly.
 
-Specialised in: Agentic AI, Machine Learning, Data Science, Team-leading, Software Development, Data Visualization.
+Specialised in: Agentic AI, Agentic Coding, Machine Learning, Data Science, Local Models, Team-leading, Software Development, Data Visualization.
 
 ## Experience & education
 
@@ -32,7 +50,7 @@ Specialised in: Agentic AI, Machine Learning, Data Science, Team-leading, Softwa
 - Trusted advisor on fast-moving AI technologies, making sure the AI we build delivers tangible business value rather than novelty
 - Focus on agentic workflows, machine learning, decision intelligence, document extraction and LLM evaluations
 - Laying the data foundations that keep AI and ML systems reliable in production
-- Spec-driven development and agentic coding workflows, moving from a clear spec to shipped AI and ML fast
+- Agentic coding workflows and new systems for agentic development such as spec-driven development, moving from a clear spec to shipped AI and ML fast
 
 ### Senior Data Science Consultant: Netcompany · 2026
 
@@ -90,12 +108,13 @@ Technologies: Python, Databricks, MLflow, Azure, PySpark.
 
 ## Technical skills
 
-- LLMs & AI agents: LangChain, LlamaIndex, PydanticAI, MCP, RAG, Vector Databases, Prompt Engineering, Few-shot Prompting, Structured Output, Fine-tuning, Synthetic Data Generation, Langfuse, RAGAS, Human-in-the-loop Evaluation, Document Extraction, Claude Code. Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta).
-- Data science & ML: Deep Learning, Traditional ML, Neuroevolution, Statistical Analysis, MLflow.
+- LLMs & AI agents: LangChain, LlamaIndex, PydanticAI, MCP, RAG, Vector Databases, Prompt Engineering, Few-shot Prompting, Structured Output, Fine-tuning, Synthetic Data Generation, Document Extraction. Experience with all major frontier AI lab APIs (OpenAI, Anthropic, Google, Meta), and with running models locally.
+- Agentic development: Claude Code, Agentic Coding, Spec-driven Development, Local Models, Agent Harness Setup, Model Benchmarking.
+- Evals & observability: LLM Evaluation, Langfuse, RAGAS, Human-in-the-loop Evaluation.
+- Data science & ML: Deep Learning, Computer Vision, Traditional ML, Time-series Prediction, Predictive Maintenance, Statistical Analysis, MLflow, Neuroevolution.
 - Programming: Python, Java, SQL. Very strong Python background, for both low-level and high-level programming.
-- Cloud & MLOps: Databricks, Cloud deployment of AI models, MLOps, ModelMesh, AI health monitoring, Azure virtual machines.
-- Big data: PySpark, Hadoop File System (HFS), High-Performance Computing with Ray.
-- Systems & security: Linux, Windows, macOS (operating systems); Information security fundamentals.
+- Cloud, MLOps & big data: Databricks, PySpark, Cloud deployment of AI models, MLOps, ModelMesh, AI health monitoring, Azure virtual machines, Hadoop File System (HDFS), High-Performance Computing with Ray.
+- Security & systems: AI Vulnerability Scanning, Vulnerability Fix Planning, Information security fundamentals; Linux, Windows, macOS (operating systems). Vulnerability scanning with Claude Mythos, through Anthropic's Cyber Verification Program (CVP).
 
 ## Personal skills
 
@@ -117,7 +136,7 @@ Technologies: Python, Databricks, MLflow, Azure, PySpark.
 
 ### Problem-solving & adaptability
 
-- Analytical thinker who quickly learns and applies new technologies and methods
+- Analytical thinker who quickly learns and applies new technologies, methods and ways of working
 - Highly flexible when project requirements, technologies or the organisation around a project change
 
 ### Languages

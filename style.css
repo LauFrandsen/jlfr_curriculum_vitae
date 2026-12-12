@@ -217,6 +217,7 @@ html.horizon #voxel-canvas { z-index: 2; pointer-events: none; }
   font-size: clamp(0.7rem, 2.6vw, 0.8rem);
   letter-spacing: 0.08em;
 }
+.hero-name span { white-space: nowrap; }   /* on a narrow phone the line breaks between the name and the title */
 
 /* LinkedIn and Heyra: two small square windows under the name; they invert on hover, like the PDF button. */
 .hero-links {
@@ -742,6 +743,15 @@ html.touring .tour-button { opacity: 0; pointer-events: none; }
   font-size: 1.1rem;
 }
 
+/* The race car: a quote the old way, in quotation marks and italics, moved in from both sides. */
+.pull {
+  margin: 1.5rem 0 1.5rem !important;
+  padding: 0 clamp(1rem, 6vw, 2.5rem);
+  color: var(--text-strong);
+  font-size: 1.04rem;
+  font-style: italic;
+}
+
 .contact {
   display: flex;
   flex-wrap: wrap;
@@ -1049,6 +1059,30 @@ html.focusing .cv, html.focusing .hero { opacity: 0.12; transition: opacity 0.5s
 .trait h3 { margin-bottom: 0.6rem !important; font-size: 0.98rem; }
 .trait li { font-size: 0.93rem; }
 
+/* what I work across: four buckets, panes of one window like the personal skills */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1px;
+  margin: 1.75rem 0 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+.area {
+  padding: 1.15rem 1.25rem 1.1rem;
+  background: #f8f6f0;
+}
+.cv .area h3 {
+  margin-bottom: 0.5rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.cv .area p { margin: 0; font-size: 0.93rem; }
+
 .cv h3.sub {
   margin: 2.75rem 0 0.9rem;
   color: var(--ink);
@@ -1298,7 +1332,8 @@ html.riding .cv, html.riding .cv *, html.riding .hero, html.riding .hero * { poi
   .project { padding-right: 1rem; }
   .project .tl-marker { top: 1.6rem; }
   .skill-group .chips { padding: 0.75rem 1rem !important; }
-  .trait { padding: 1rem 1rem 0.85rem; }
+  .trait, .area { padding: 1rem 1rem 0.85rem; }
+  .cv .area p { font-size: 0.86rem; }
   .trait h3 { font-size: 0.92rem; }
   .trait li { font-size: 0.86rem; }
   .note { font-size: 0.8rem; }
@@ -1309,59 +1344,215 @@ html.riding .cv, html.riding .cv *, html.riding .hero, html.riding .hero * { poi
   .dialog-body li { margin-bottom: 0.4rem; }
 }
 
-/* ---------- print / PDF: clean paper version ---------- */
+/* ---------- print / PDF: the CV on two sheets of A4 ---------- */
+/* Ink on white paper, in the page's own type: the name with a still orb beside it, section labels in
+   mono with a hairline, each role's place and dates set to the right of its title, skills as rows of
+   plain text instead of tags. Sizes are in pt and mm here: this is paper. (A printed page is about
+   660px wide, so the rules for screens under 800px and 1100px apply to it too.) */
 
-@page { size: A4; margin: 14mm 16mm; }
+@page {
+  size: A4;
+  margin: 12mm 16mm 14mm;
+  /* A quiet line at the foot of each sheet (where the browser supports page margin boxes). */
+  @bottom-left {
+    content: "Jonas Biune Frandsen - Curriculum vitae";
+    color: #8b867e;
+    font: 6.5pt ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    color: #8b867e;
+    font: 6.5pt ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+    letter-spacing: 0.1em;
+  }
+}
 
 @media print {
   :root {
-    --text: #222;
-    --text-strong: #000;
-    --ink: #000;
-    --muted: #555;
-    --line: #ccc;
+    --text: #2b2926;
+    --text-strong: #11100f;
+    --ink: #11100f;
+    --muted: #6b665f;
+    --line: #d8d4cc;
+    --line-strong: #11100f;
     --chip-bg: transparent;
     --raised: transparent;
   }
   html, body { background: #fff !important; }
-  body { font-size: 9.5pt; line-height: 1.45; color: var(--text); }
-  .void, .voxel-halo, #voxel-canvas, .paper-fade, .voxel-rest, .voxel-focus, .hero, .pdf-button, .sound-button, .corner, .tour, .tour-button, .callout, .callout-box, .print-hide, .tune-panel,
-  .project-hint, .project-dialog { display: none !important; }
-  .project-more { display: block; }
-  .project { padding: 0; border: 0; margin-bottom: 0.9rem; break-inside: avoid; }
-  .project-open { font-weight: inherit; }
+  body {
+    color: var(--text);
+    font-size: 8.8pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .void, .voxel-halo, #voxel-canvas, .paper-fade, .voxel-rest, .voxel-focus, .hero, .pdf-button, .sound-button, .corner, .tour, .tour-button, .callout, .callout-box, .print-hide, .screen-only, .tune-panel,
+  .project-hint, .project-dialog, .ride { display: none !important; }
   .print-only { display: block; }
+  span.print-only { display: inline; }
   .js .reveal { opacity: 1 !important; transform: none !important; }
   html.riding .cv { opacity: 1 !important; }
-  .ride { display: none !important; }
-  a { color: var(--text-strong); text-decoration: none; }
+  a { color: inherit; text-decoration: none; }
 
   .cv { max-width: none; margin: 0; padding: 0; text-shadow: none; }
-  .cv section { padding-top: 1.1rem; break-inside: auto; }
-  .intro { padding-top: 0 !important; }
-  .intro h1 { font-size: 22pt; font-weight: 400; }
-  .role { font-size: 11pt; margin-bottom: 0.4rem; }
-  .lead { margin-top: 0.8rem !important; font-size: 10pt; }
-  .print-link { color: var(--muted); font-size: 8.5pt; margin-bottom: 0.4rem !important; }
-  .cv h2 { margin-bottom: 0.7rem; font-size: 8pt; }
-  .cv h3 { font-size: 10.5pt; }
-  .contact { font-size: 8.5pt; }
+  .cv p { margin: 0 0 2.2mm; orphans: 2; widows: 2; }
+  .cv ul { padding-left: 3.6mm; }
+  .cv li { margin-bottom: 0.5mm; break-inside: avoid; }
+  .cv li::marker { color: #a39e95; font-size: 7pt; }
+  .cv section { padding-top: 4.6mm; break-inside: auto; isolation: auto; }
+
+  /* Section labels: number, name, hairline. Never left alone at the foot of a sheet. */
+  .cv h2 {
+    position: static;
+    gap: 2.5mm;
+    margin: 0 0 2.6mm;
+    padding: 0;
+    background: none !important;
+    box-shadow: none !important;
+    font-size: 7pt;
+    letter-spacing: 0.18em;
+    break-after: avoid;
+  }
+  .cv h2::after { height: 0.5pt; background: var(--ink); opacity: 0.35; }
+  .cv h3 { font-size: 10pt; font-weight: 600; line-height: 1.3; break-after: avoid; }
+
+  /* The head of the CV: name, title and how to reach me on the left, the orb on the right, an ink rule under both. */
+  .intro {
+    display: grid;
+    grid-template-columns: 1fr 37mm;
+    column-gap: 8mm;
+    padding-top: 0 !important;
+  }
+  .intro > * { grid-column: 1 / -1; }
+  .intro h1 {
+    grid-area: 1 / 1;
+    align-self: end;
+    margin: 0 0 1.6mm;
+    font-size: 27pt;
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+  }
+  .intro .role { grid-area: 2 / 1; margin: 0 0 3.2mm; color: var(--ink); font-size: 10.5pt; }
+  /* How to reach me, in two rows: mail, phone and city, then the two addresses. */
+  .intro .contact { grid-area: 3 / 1; gap: 0.9mm 5mm; margin: 0 !important; font-size: 7.4pt; }
+  .contact li:nth-child(2), .contact .print-link { order: 1; }
+  .contact .print-link { color: var(--muted); }
+  .print-link a { color: var(--ink); }
+  .print-orb {
+    grid-area: 1 / 2 / span 3 / auto;
+    align-self: center;
+    width: 37mm;
+    height: auto;
+    color: var(--ink);
+  }
+  .intro .lead {
+    margin: 4mm 0 2.8mm !important;
+    padding-top: 4mm;
+    border-top: 0.6pt solid var(--ink);
+    color: var(--ink);
+    font-size: 10.2pt;
+    line-height: 1.42;
+  }
+  .pull { margin: 0 0 3mm !important; padding: 0 12mm; font-size: 9.6pt; break-inside: avoid; }
+
+  /* The four buckets: two by two, each under a hairline. */
+  .areas {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.6mm 8mm;
+    margin: 3.4mm 0 0;
+    border: 0;
+    background: none;
+  }
+  .area { padding: 1.8mm 0 0; border-top: 0.5pt solid var(--line); background: none; break-inside: avoid; }
+  .cv .area h3 { margin-bottom: 0.8mm; font-size: 6.6pt; font-weight: 500; letter-spacing: 0.12em; }
+  .cv .area p { margin: 0; font-size: 8.5pt; line-height: 1.4; }
+
+  /* Tags: small and sharp. */
+  .chips { gap: 1mm; margin-top: 3mm !important; }
+  .chips li { margin: 0; padding: 0.15mm 1.6mm; border: 0.5pt solid #b9b4ab; font-size: 7.4pt; line-height: 1.5; }
+
+  /* Roles and studies: the title on the left, the place and dates on the right, on one line. */
   .timeline::before, .tl-marker { display: none; }
-  .cv .tl-item, .project { padding-left: 0; margin-bottom: 0.9rem; break-inside: avoid; }
-  .tl-meta { margin-bottom: 0.3rem !important; font-size: 8.5pt; }
-  .chips { gap: 0.25rem; margin-top: 0.5rem !important; }
-  .chips li { padding: 0.05rem 0.45rem; font-size: 8pt; border-color: #bbb; }
-  .skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem 1.4rem; border: 0; }
-  .skill-group { display: block; break-inside: avoid; }
-  .skill-group + .skill-group { border-top: 0; }
-  .cv .skill-group h3 { padding: 0; border: 0; font-size: 8pt; }
-  .skill-group .chips { padding: 0 !important; margin-top: 0.4rem !important; }
-  .skill-group .note { margin-top: 0.4rem !important; padding: 0; }
-  .traits { grid-template-columns: 1fr 1fr; gap: 0.8rem 1.4rem; border: 0; background: none; }
+  .cv .tl-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 6mm;
+    align-items: baseline;
+    margin: 0 0 3.6mm;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  .cv .tl-item { break-inside: avoid; }
+  .cv .tl-item:last-child { margin-bottom: 0; }
+  .tl-item > * { grid-column: 1 / -1; }
+  .tl-item > h3 { grid-column: 1; }
+  .tl-item > .tl-meta { grid-column: 2; margin: 0 !important; text-align: right; }
+  .tl-item > ul { margin-top: 1.1mm; }
+  .tl-meta { font-size: 7.4pt; }
+  .tl-kind { font-size: 6.4pt; }
+  .tl-item:has(.tl-kind) > ul { columns: 2; column-gap: 8mm; }   /* studies: their few points in two columns */
+
+  /* Projects: side by side, each in short: what it was, and what it was built with. (The points of
+     its pane are the role's own, above.) */
+  #projects { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; break-inside: avoid; }
+  #projects > h2 { grid-column: 1 / -1; }
+  .project { margin: 0; padding: 0; border: 0; background: none; break-inside: avoid; }
+  .project-open { font-weight: inherit; }
+  .project-open::after { content: none; }
+  .project .tl-meta { margin: 0.3mm 0 0 !important; }
+  .project-summary { margin: 1.2mm 0 0 !important; }
+  .project-more { display: block; }
+  .project-more > ul:not(.chips) { display: none; }
+
+  /* Skills: a row per group, its name in mono on the left, the skills as a line of plain text. */
+  .skill-groups { border: 0; background: none; }
+  .skill-group {
+    display: block;
+    position: relative;
+    padding: 0.9mm 0 0.9mm 41mm;
+    border-top: 0.5pt solid var(--line);
+    break-inside: avoid;
+  }
+  .skill-group:first-child { padding-top: 0; border-top: 0; }
+  .skill-group:last-child { padding-bottom: 0; }
+  .skill-group:first-child h3 { padding-top: 0.5mm; }
+  .skill-group + .skill-group { border-top: 0.5pt solid var(--line); }
+  .cv .skill-group h3 {
+    position: absolute;
+    left: 0;
+    width: 39mm;
+    padding: 0.5mm 0 0;
+    border: 0;
+    font-size: 6.6pt;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+  }
+  /* (Here, and under a project, the tags are a line of words with a hyphen between them.) */
+  .skill-group .chips, .project .chips { display: block; margin: 0 !important; padding: 0 !important; }
+  .skill-group .chips, .skill-group .note { display: inline; }   /* a group's note runs on after its skills */
+  .skill-group .note::before { content: "\2002"; }
+  .skill-group .chips li, .project .chips li { display: inline-block; padding: 0; border: 0; font-size: 8.4pt; line-height: 1.42; white-space: nowrap; }
+  .skill-group .chips li:not(:last-child)::after, .project .chips li:not(:last-child)::after { content: "-"; margin: 0 1.4mm; color: #a39e95; }
+  .project .chips { margin-top: 1.2mm !important; }
+  .project .chips li { color: var(--muted); font-family: var(--mono); font-size: 7.2pt; }
+  .skill-group .note { margin: 0 !important; padding: 0; font-size: 7.8pt; }
+
+  /* Personal skills: two by two. */
+  .traits { grid-template-columns: 1fr 1fr; gap: 2.4mm 8mm; border: 0; background: none; }
   .trait { padding: 0; background: none; break-inside: avoid; }
-  .trait li { font-size: 9pt; }
-  .cv h3.sub { margin-top: 1rem; }
-  .site-footer { margin-top: 1.2rem; padding-top: 0.6rem; }
+  .trait h3 { margin-bottom: 0.8mm !important; font-size: 9.2pt; }
+  .trait li { font-size: 8.3pt; }
+  /* Languages: the label and the two of them on one line. */
+  .cv h3.sub { float: left; margin: 3.6mm 9mm 0 0; font-size: 6.6pt; font-weight: 500; line-height: 2.1; }
+  .languages { gap: 1mm 9mm; margin-top: 3.6mm !important; }
+  .languages span { font-size: 7.4pt; }
+  #beyond p { margin-bottom: 0; }
+
+  .site-footer { margin-top: 3.4mm; padding-top: 1.8mm; border-top: 0.5pt solid var(--line); text-align: left; }
   .site-footer .contact { display: none; }
-  .updated { margin: 0; }
+  .updated { margin: 0 !important; font-size: 6.6pt; letter-spacing: 0.1em; text-transform: uppercase; }
 }
